@@ -83,20 +83,11 @@ li a:hover {
 }
 
 .genFact {
-  /*
-  background:#2A9D8F;
-  border-radius: 15px;
-  border-style: none;
-  border-width: 100px;
-  */
-  
-  padding: 15px;
+  /*padding: 15px;*/
 
-  margin-top: 30px;
-  /*margin-left: auto;
-  margin-right: 5%;*/
-  width: 80%;        /* 👈 Controls how wide it is */
-  max-width: 500px;
+  /*margin-top: 30px;*/
+  width: 100%;       
+  max-width: 800px;
 
   font-size: 2em;
   text-align: center;
