@@ -1,4 +1,4 @@
-/* STYLE SECTIONING TAGS */
+/* HOME PAGE */
 * { /* Reset the space of the webpage */
    margin: 0px;
    padding: 0px;
@@ -10,12 +10,9 @@ body {
 }
 
 /* STYLE TEXT */
-
 h1 {
   color: navy;
 }
-
-/* STYLE QUESTION BAR */
 
 /* STYLE IMAGES */
 .fact-img img{
@@ -72,10 +69,11 @@ li a:hover {
   background-color:#ffa3a5;
 }
 
+  
 /* STYLE FUN FACTS */
 .info-section {
-  padding: 4em 2em;
-  background-color:gray; 
+  padding: 4em 2em; 
+  background-image: linear-gradient(to right, #264653, #4f8296, #86b7ca);
 }
 
 .fact-content {
@@ -110,8 +108,13 @@ li a:hover {
 }
 
 /* STYLE SHARE BAR */
+
+.help-section {
+  padding: 4em 2em;
+  background-image: linear-gradient(to right, #2A9D8F, #128275, #08685d);
+  
 .help {
-  background: #BF4342;
+  /*background: #BF4342;
   border-radius: 15px;
   border-style: none;
   border-width: 100px;
@@ -121,10 +124,13 @@ li a:hover {
   margin-top: 30px;
   margin-left: 35%;
   margin-right: 35%;
-
+  */
   text-align: center;
   line-height: 1.2em;
   color: white;
+
+  flex: 1;
+  font-size: 2em;
 }
 
 #yourQuestion {
@@ -158,3 +164,26 @@ li a:hover {
 
   
 /* ADD MORE! */
+#factButton {
+  background-color: white;
+  color: #264653;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+#factButton:hover {
+  background-color: #1a2f38;
+  transform: scale(1.05);
+}
+
+/*********************************************************/
+
+/* IMPACT PAGE */
