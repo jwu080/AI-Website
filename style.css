@@ -78,7 +78,7 @@ li a:hover {
   align-items: center;
   padding: 4em 2em;
   background-color:gray; 
-  gap: 300px;
+  gap: 50px;
   /*flex-wrap: wrap;*/
 }
 
@@ -87,7 +87,7 @@ li a:hover {
 
   /*margin-top: 30px;*/
   width: 100%;       
-  max-width: 800px;
+  /*max-width: 800px;*/
 
   font-size: 2em;
   text-align: center;
