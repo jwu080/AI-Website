@@ -2,7 +2,7 @@
 <html>
   <head>
     
-    <title>YOUR NAME HERE</title>
+    <title>Jessica W.</title>
     <meta charset="utf-8" />
 	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 	  <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,9 +17,62 @@
   
   <body>
     
-    <h1>This is my very own website!</h1>
-
-    <img src="assets/cat.jpg">
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="impact.html">Impact</a>
+        </li>
+        <li>
+          <a href="ethics.html">Ethics</a>
+        </li>
+        <li>
+          <a href="applications.html">Applications</a>
+        </li>
+      </ul>
+    </nav>
     
+    <!--
+    <h1 class="frontpage-msg">Responsible and Ethical Use of AI</h1>
+    <img class="frontpage-img">src="assets/frontpage.jpg" alt="swirls of paint">
+    -->
+
+    <div class="frontpage">
+      <img src="assets/frontpage.jpg" alt="swirls of paint" style="width:100%;">
+      <div class="frontpage-msg">Responsible and Ethical Use of AI</div>
+    </div>
+
+    <section class="info-section">
+      <div class="fact-img">
+        <img src="assets/hand.jpg" alt="robotic hand holding brain">
+      </div>
+      <div class="genFact">
+        <p>Curious about AI?</p>
+        <p>Click to learn something new!</p>
+        <button id="factButton">FACTS</button>
+        <p>Then go share it.</p>   
+      </div>
+  
+      <p id="fact">The first AI chatbot, ELIZA, was built in 1966—and acted like a therapist.</p>
+    </section>
+    
+    
+    <div class="help">
+      <p>Any questions or concerns?</p>
+
+    <!-- Add your input fields here -->
+      <label for="name">Your Name:</label>
+      <input type="text" id="myName">
+      <br>
+      <label for="question">Question:</label>
+      <input type="text" id="myQ">
+      <br>
+      <button id="confirm">Confirm</button>
+    </div>
+
+    <p id="yourQuestion"></p>
+    <p id="feedback"></p>
   </body>
 </html>

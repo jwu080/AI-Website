@@ -5,7 +5,8 @@
 }
 
 body {
- background-color: lightcyan; 
+   background-color: lightcyan; 
+   text-align: center
 }
 
 /* STYLE TEXT */
@@ -14,10 +15,155 @@ h1 {
   color: navy;
 }
 
+/* STYLE QUESTION BAR */
+
 /* STYLE IMAGES */
+.fact-img img{
+  width: 700px; 
+  height: auto;
+  display: block;
+}
+
+/*STYLE FRONTPAGE*/
+.frontpage {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
+.frontpage-msg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3em;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px black;
+  
+}
+
+.frontpage-img {
+  width: 100%;
+  display: block;
+}
 
 /* STYLE NAV BAR */
+ul {
+  list-style-type: none;
+  background-color: #BF4342;
+  overflow: hidden;
+  padding: 1em;
+  text-align: right;
+}
 
-/* STYLE BUTTONS */
+li {
+  display: inline;
+}
 
+li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.3em;
+  padding: 1em;
+}
+
+li a:hover {
+  background-color:#ffa3a5;
+}
+
+/* STYLE FUN FACTS */
+.info-section {
+  display: flex;
+  align-items: center;
+  padding: 4em 2em;
+  background-color:gray; 
+  gap: 300px;
+  /*flex-wrap: wrap;*/
+}
+
+.genFact {
+  /*
+  background:#2A9D8F;
+  border-radius: 15px;
+  border-style: none;
+  border-width: 100px;
+  */
+  
+  padding: 15px;
+
+  margin-top: 30px;
+  /*margin-left: auto;
+  margin-right: 5%;*/
+  width: 80%;        /* 👈 Controls how wide it is */
+  max-width: 500px;
+
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: white;
+}
+
+#fact {
+  border-style: none;
+  padding: 15px;
+
+  margin-top: 30px;
+  margin-left: 15%;
+  margin-right: 15%;
+
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: #264653;
+}
+
+/* STYLE SHARE BAR */
+.help {
+  background: #BF4342;
+  border-radius: 15px;
+  border-style: none;
+  border-width: 100px;
+  
+  padding: 15px;
+
+  margin-top: 30px;
+  margin-left: 35%;
+  margin-right: 35%;
+
+  text-align: center;
+  line-height: 1.2em;
+  color: white;
+}
+
+#yourQuestion {
+  border-style: none;
+
+  padding: 15px;
+
+  margin-top: 30px;
+  margin-left: 15%;
+  margin-right: 15%;
+
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: #264653;
+}
+
+#feedback {
+  border-style: none;
+
+  padding: 15px;
+
+  margin-left: 15%;
+  margin-right: 15%;
+
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: #264653;
+}
+
+  
 /* ADD MORE! */
