@@ -3,7 +3,9 @@ var displayN = document.getElementById("feedback");
 var displayQ = document.getElementById("yourQuestion");
 var button = document.getElementById("confirm");
 
-button.addEventListener("click", showResponse);
+if (button) {
+  button.addEventListener("click", showResponse);
+}
 
 function showResponse() {
   var name = document.getElementById("myName").value;
