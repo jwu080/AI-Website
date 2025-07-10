@@ -74,21 +74,23 @@ li a:hover {
 
 /* STYLE FUN FACTS */
 .info-section {
-  display: flex;
-  align-items: center;
   padding: 4em 2em;
   background-color:gray; 
+}
+
+.fact-content {
+  display: flex;
+  align-items: center;
   gap: 50px;
-  /*flex-wrap: wrap;*/
+  margin-bottom: 2em;
+}
+
+.fact-img {
+  flex: 1;
 }
 
 .genFact {
-  /*padding: 15px;*/
-
-  /*margin-top: 30px;*/
-  width: 100%;       
-  /*max-width: 800px;*/
-
+  flex: 1;
   font-size: 2em;
   text-align: center;
   line-height: 1.2em;
@@ -98,15 +100,13 @@ li a:hover {
 #fact {
   border-style: none;
   padding: 15px;
-
-  margin-top: 30px;
-  margin-left: 15%;
-  margin-right: 15%;
-
+  margin: 0 15%;
   font-size: 2em;
   text-align: center;
   line-height: 1.2em;
   color: #264653;
+  background-color: white;
+  border-radius: 10px;
 }
 
 /* STYLE SHARE BAR */
