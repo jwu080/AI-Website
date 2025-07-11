@@ -107,30 +107,69 @@ li a:hover {
   border-radius: 10px;
 }
 
-/* STYLE SHARE BAR */
+#factButton {
+  background-color: white;
+  color: #264653;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+#factButton:hover {
+  background-color: #1a2f38;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* STYLE HELP BAR */
+.help-first {
+  flex: 1;
+  font-size: 2em;
+  text-align: center;
+  line-height: 1.2em;
+  color: white;
+}
 
 .help-section {
   padding: 4em 2em;
-  background-image: linear-gradient(to right, #2A9D8F, #128275, #08685d);
-  
-.help {
-  /*background: #BF4342;
-  border-radius: 15px;
-  border-style: none;
-  border-width: 100px;
-  
-  padding: 15px;
+  background-image: linear-gradient(to right, #44c1b2, #128275, #08685d);
+}
 
-  margin-top: 30px;
-  margin-left: 35%;
-  margin-right: 35%;
-  */
+.help {
   text-align: center;
   line-height: 1.2em;
   color: white;
 
   flex: 1;
   font-size: 2em;
+}
+
+#confirm {
+  background-color: white;
+  color: #2A9D8F;
+  padding: 10px 20px;
+  font-size: 0.8em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+#confirm:hover {
+  background-color: #1a2f38;
+  transform: scale(1.05);
+  color:white;
 }
 
 #yourQuestion {
@@ -162,28 +201,29 @@ li a:hover {
   color: #264653;
 }
 
-  
-/* ADD MORE! */
-#factButton {
-  background-color: white;
-  color: #264653;
-  padding: 10px 20px;
-  font-size: 1.1em;
-  border: none;
-  border-radius: 10px;
-  cursor: pointer;
-  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
-  transition: all 0.3s ease;
-  
-  margin-top: 1em;
-  margin-bottom: 1em;
-}
-
-#factButton:hover {
-  background-color: #1a2f38;
-  transform: scale(1.05);
-}
 
 /*********************************************************/
 
 /* IMPACT PAGE */
+
+.impactPage {
+  position: relative;
+  display: flex;
+  width: 100%;
+}
+
+.impactpage-msg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3em;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px black;
+}
+
+.impactpage-img {
+  width: 100%;
+  display: block;
+}
