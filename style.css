@@ -205,8 +205,8 @@ li a:hover {
 /*********************************************************/
 
 /* IMPACT PAGE */
-
-.impactPage {
+/*HEADING*/
+.impactpage {
   position: relative;
   display: flex;
   width: 100%;
@@ -226,4 +226,82 @@ li a:hover {
 .impactpage-img {
   width: 100%;
   display: block;
+}
+
+.separate img {
+  width: 70%;
+  max-width: 700px;
+}
+  
+/*BENEFITS OF AI//////////////////////////////////////*/
+.intro-content {
+  text-align: left;
+  line-height: 1.2em;
+  color: black;
+
+  flex: 1;
+  font-size: 1.3em;
+  margin-left:200px;
+  margin-right:200px;
+  margin-bottom:none;
+}
+#ai {
+  color: #4439db;
+  font-weight: bold;
+  font-size: 2em;
+  text-shadow: 1px 1px 5px white;
+  margin-bottom: 0.5em;
+}
+
+.intro-section { /*needs to change colorrrrrrrrrrrrr*/
+  /*padding: 4em 2em;*/
+  margin-top:2em;
+  margin-bottom:1em;
+  padding-left:2em;
+  padding-right:2em;
+  /*background-image: linear-gradient(to right,#E9C46A,#edc050, #e9ae1c); */
+}
+.pro-section {
+  padding: 4em 2em;
+  text-align: left;
+}
+  
+.pro-content {
+  text-align: left;
+  line-height: 1.2em;
+
+  flex: 1;
+  font-size: 1.3em;
+  margin-left:200px;
+  margin-right:200px;
+}
+
+#pro {
+  color: black;
+  font-weight: bold;
+  font-size: 2em;
+  /*text-shadow: 1px 1px 5px black;*/
+  margin-bottom: 0.5em;
+}
+  
+#pro-start {
+  color: #4439db;
+  font-weight: bold;
+  font-size: 2em;
+  /*text-shadow: 1px 1px 5px black;*/
+  margin-bottom: 0.5em;
+}
+
+#pro-msg {
+  margin-bottom: 3em;
+}
+
+/*********************************************************/
+
+/* IMPACT PAGE */
+/*HEADING*/
+.ethicsPage {
+  position: relative;
+  display: flex;
+  width: 100%;
 }
